@@ -1,0 +1,5 @@
+/* Minimal custom styles - most styling now via Tailwind */
+.app-root {
+  @apply min-h-screen;
+}
+
